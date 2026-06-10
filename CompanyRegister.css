@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ================= BACKGROUND ================= */
+.cr-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating shapes */
+.cr-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.4;
+  animation: float 10s infinite alternate ease-in-out;
+}
+
+.sh1 {
+  width: 300px;
+  height: 300px;
+  background: #7f5af0;
+  top: -80px;
+  left: -80px;
+}
+
+.sh2 {
+  width: 400px;
+  height: 200px;
+  background: #2cb67d;
+  bottom: -60px;
+  right: -60px;
+}
+
+.sh3 {
+  width: 500px;
+  height: 150px;
+  background: #e96aff;
+  top: 40%;
+  left: 60%;
+}
+
+@keyframes float {
+  from { transform: translate(0, 0); }
+  to { transform: translate(40px, 30px); }
+}
+
+/* ================= MAIN CONTAINER ================= */
+.cr-container {
+  display: flex;
+  width: 1000px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+  z-index: 2;
+}
+
+/* ================= LEFT PANEL ================= */
+.cr-left {
+  flex: 1;
+  padding: 40px;
+  color: #fff;
+}
+
+.cr-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cr-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7f5af0, #2cb67d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.cr-tagline {
+  margin: 20px 0;
+  font-size: 18px;
+  color: rgba(255,255,255,0.8);
+}
+
+.cr-feature {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.cr-fi {
+  font-size: 20px;
+}
+
+/* ================= RIGHT PANEL ================= */
+.cr-right {
+  flex: 1;
+  padding: 40px;
+}
+
+/* ================= FORM ================= */
+.cr-form-box {
+  color: #fff;
+}
+
+.cr-form-header h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.cr-form-header p {
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 20px;
+}
+
+/* ================= STEP INDICATOR ================= */
+.cr-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.cr-step {
+  text-align: center;
+}
+
+.cr-step-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 12px;
+}
+
+.cr-step.active .cr-step-dot {
+  background: linear-gradient(135deg, #7f5af0, #2cb67d);
+}
+
+.cr-step-line {
+  width: 50px;
+  height: 2px;
+  background: rgba(255,255,255,0.3);
+  margin: 0 10px;
+}
+
+/* ================= FIELDS ================= */
+.cr-field {
+  margin-bottom: 12px;
+}
+
+.cr-field label {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+}
+
+.cr-field span {
+  color: #ff6b6b;
+}
+
+.cr-field input,
+.cr-field select,
+.cr-field textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.07);
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.cr-field input:focus,
+.cr-field select:focus,
+.cr-field textarea:focus {
+  border-color: #7f5af0;
+  box-shadow: 0 0 0 2px rgba(127,90,240,0.2);
+}
+
+/* Row */
+.cr-row {
+  display: flex;
+  gap: 10px;
+}
+
+.cr-row .cr-field {
+  flex: 1;
+}
+
+/* ================= BUTTONS ================= */
+.cr-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7f5af0, #2cb67d);
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cr-btn:hover {
+  transform: translateY(-2px);
+}
+
+.cr-btn-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cr-btn-back {
+  flex: 1;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ================= ERRORS ================= */
+.cr-error {
+  color: #ff6b6b;
+  font-size: 11px;
+}
+
+.cr-api-error {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+.cr-success {
+  color: #2cb67d;
+  margin-top: 10px;
+}
+
+/* ================= LOGIN LINK ================= */
+.cr-login-link {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.cr-login-link span {
+  color: #7f5af0;
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .cr-container {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cr-left {
+    display: none;
+  }
+}
